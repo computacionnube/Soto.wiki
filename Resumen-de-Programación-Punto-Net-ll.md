@@ -39,7 +39,9 @@ Modelos de datos de representación o de implementación. disponen de conceptos 
 * Modelos de representación
 
    Jerárquico 
+
    De Red 
+
    Relacional
 
 DDL Proporciona las facilidades para definir los objetos de la BD.
